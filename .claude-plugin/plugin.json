@@ -1,0 +1,7 @@
+{
+  "name": "ds-skills",
+  "description": "Make AI build screens with your design system, and check that it did",
+  "version": "0.1.0",
+  "author": { "name": "Ariadna Cavalcante" },
+  "license": "MIT"
+}

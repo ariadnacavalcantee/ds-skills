@@ -1,0 +1,23 @@
+{
+  "name": "Varal",
+  "tokens": ["tokens.css"],
+  "stylesheets": ["components.css"],
+  "classPrefix": "vr-",
+  "components": [
+    { "name": "Button", "class": "vr-button", "replaces": "button" },
+    { "name": "Choice", "class": "vr-choice-input", "replaces": "input[type=radio]" },
+    { "name": "Field", "class": "vr-input", "replaces": ["input", "textarea", "select"] },
+    { "name": "Link", "class": "vr-link", "replaces": "a" },
+    { "name": "Button as link", "class": "vr-button", "replaces": "a" }
+  ],
+  "contrast": [
+    { "text": "--vr-ink", "on": "--vr-surface" },
+    { "text": "--vr-ink-soft", "on": "--vr-surface" },
+    { "text": "--vr-ink-soft", "on": "--vr-wash" },
+    { "text": "--vr-on-sky", "on": "--vr-sky" },
+    { "text": "--vr-on-sky", "on": "--vr-sky-deep" },
+    { "text": "--vr-on-sun", "on": "--vr-sun" },
+    { "text": "--vr-sky-deep", "on": "--vr-wash" },
+    { "text": "--vr-edge", "on": "--vr-surface", "min": 3 }
+  ]
+}

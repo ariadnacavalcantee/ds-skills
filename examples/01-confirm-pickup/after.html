@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a pickup</title>
+<link rel="stylesheet" href="../varal/tokens.css">
+<link rel="stylesheet" href="../varal/components.css">
+</head>
+<body class="vr-page">
+  <div class="vr-app">
+    <header class="vr-bar"><span class="vr-brand">varal</span><a class="vr-link" href="#help">Help</a></header>
+    <svg class="vr-clothes" viewBox="0 0 375 176" aria-hidden="true">
+      <path d="M-10 52Q187 92 385 46" fill="none" stroke="var(--vr-ink)" stroke-width="2.5"/>
+      <g transform="translate(70 64.5)"><g><path d="M-22 0-38 11-29 29-20 24V72q0 4 4 4h32q4 0 4-4V24l9 5 9-18L22 0Q14 10 0 10T-22 0Z" fill="var(--vr-surface)" stroke="var(--vr-surface)" stroke-width="4" stroke-linejoin="round"/><rect x="-22.5" y="-8" width="5" height="15" rx="2" fill="var(--vr-ink)"/><rect x="17.5" y="-8" width="5" height="15" rx="2" fill="var(--vr-ink)"/></g></g>
+      <g transform="translate(140 70)"><g><path d="M-9 0H9V33q0 5 4 8l9 7q8 7 1 14-7 5-15 0L-5 51q-4-3-4-9Z" fill="var(--vr-sun)"/><path d="M-9 0H9V9H-9Z" fill="var(--vr-surface)"/><rect x="-2.5" y="-8" width="5" height="15" rx="2" fill="var(--vr-ink)"/></g></g>
+      <g transform="translate(178 70.5)"><g><path d="M-9 0H9V33q0 5 4 8l9 7q8 7 1 14-7 5-15 0L-5 51q-4-3-4-9Z" fill="var(--vr-sun)"/><path d="M-9 0H9V9H-9Z" fill="var(--vr-surface)"/><rect x="-2.5" y="-8" width="5" height="15" rx="2" fill="var(--vr-ink)"/></g></g>
+      <g transform="translate(246 67.5)"><g><rect x="-26" width="52" height="86" rx="4" fill="var(--vr-coral)"/><path d="M-26 58h52v6h-52zM-26 69h52v6h-52z" fill="var(--vr-surface)"/><rect x="-22.5" y="-8" width="5" height="15" rx="2" fill="var(--vr-ink)"/><rect x="17.5" y="-8" width="5" height="15" rx="2" fill="var(--vr-ink)"/></g></g>
+      <g transform="translate(323 58.5)"><g><path d="M-25 0H25L32 48q0 5-5 5H9q-4 0-5-4L0 24-4 49q-1 4-5 4H-27q-5 0-5-5Z" fill="var(--vr-mist)"/><rect x="-22.5" y="-8" width="5" height="15" rx="2" fill="var(--vr-ink)"/><rect x="17.5" y="-8" width="5" height="15" rx="2" fill="var(--vr-ink)"/></g></g>
+    </svg>
+    <form class="vr-sheet">
+      <h1 class="vr-title">When should we come by tomorrow?</h1>
+      <fieldset class="vr-choices" aria-label="Tomorrow">
+        <label class="vr-choice"><input class="vr-choice-input" type="radio" name="time" checked><b>8–10</b>morning</label>
+        <label class="vr-choice"><input class="vr-choice-input" type="radio" name="time"><b>12–14</b>midday</label>
+        <label class="vr-choice"><input class="vr-choice-input" type="radio" name="time"><b>18–20</b>evening</label>
+      </fieldset>
+      <ul class="vr-rows">
+        <li class="vr-row"><span>Rua das Flores, 82</span><span>1 bag</span></li>
+        <li class="vr-row"><span>Wash and fold</span><span>R$ 48</span></li>
+        <li class="vr-row"><span>Pickup and delivery</span><span>R$ 9</span></li>
+      </ul>
+      <div class="vr-field">
+        <label class="vr-label" for="note">Note for the driver</label>
+        <input class="vr-input" id="note" type="text">
+      </div>
+      <div class="vr-pay">
+        <span class="vr-price">R$ 57<small>pay on delivery</small></span>
+        <button class="vr-button" type="submit">Confirm pickup</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Orders</title>
+<style>
+/* This one tried to use the system: some names are invented. */
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; font-family: Inter, system-ui, sans-serif; background: #f8fafc; color: #0f172a; }
+.header { display: flex; justify-content: space-between; padding: 20px 32px; background: var(--vr-primary, #6366f1); color: white; }
+.logo { font-weight: 800; font-size: 20px; }
+.container { max-width: 460px; margin: 0 auto; padding: 20px; }
+h1 { font-size: 28px; margin: 0 0 20px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 16px; }
+.stat, .order { background: white; border-radius: 16px; padding: 14px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06); border: 1px solid #e2e8f0; }
+.stat b { display: block; font-size: 30px; color: #6366f1; }
+.stat span { font-size: 13px; color: #94a3b8; }
+.order { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 12px; border-left: 4px solid #6366f1; }
+.order.late { border-left-color: #f59e0b; }
+.order div { flex: 1; min-width: 180px; }
+.order small { color: #94a3b8; }
+.pill { padding: 5px 12px; border-radius: 999px; font-size: 12px; background: #fef3c7; color: #f59e0b; }
+.pill.ok { background: #dcfce7; color: #22c55e; }
+</style>
+</head>
+<body>
+<header class="header"><span class="logo">🧺 Varal</span><span>🔔</span></header>
+<main class="container">
+  <h1>Welcome back! 👋</h1>
+  <div class="stats">
+    <div class="stat"><b>3</b><span>Total Orders</span></div>
+    <div class="stat"><b>2</b><span>Completed</span></div>
+    <div class="stat"><b>1</b><span>In Progress</span></div>
+  </div>
+  <div class="order late"><div><strong>Order #2214</strong><br><small>Oops! There's a slight delay.</small></div><span class="pill">Processing</span><button class="vr-button vr-button--ghost">View Details</button></div>
+  <div class="order"><div><strong>Order #2189</strong><br><small>December 3</small></div><span class="pill ok">Completed</span><button class="vr-button vr-button--ghost">View Details</button></div>
+  <div class="order"><div><strong>Order #2150</strong><br><small>November 19</small></div><span class="pill ok">Completed</span><button class="vr-button vr-button--ghost">View Details</button></div>
+</main>
+</body>
+</html>

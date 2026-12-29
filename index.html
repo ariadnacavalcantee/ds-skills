@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DS Skills: teach AI your design system</title>
+<meta name="claude:search" content="Demo page for DS Skills, a set of agent skills for building UI with a design system. Two mobile screens sit side by side, one generic and one on-system; click a finding to see it marked. A small properties panel lets you take a button off-system and watch the checker react. White, monospaced and centred, with pink Figma-style selections, in English and Portuguese.">
+<meta name="description" content="Agent skills that make AI build screens with your design system, and a checker that proves it.">
+<link rel="stylesheet" href="site/page.css">
+</head>
+<body>
+<header class="nav"><div class="nav-in">
+  <a class="brand" href="#demo"><span class="mark">a</span>DS Skills</a>
+  <nav><a href="#try" data-t="navtry">Try it</a><a href="#skills">Skills</a><a href="https://github.com/ariadnacavalcantee/ds-skills">GitHub</a></nav>
+  <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="pt" aria-label="Português">PT</button><button type="button" data-lang="en" aria-label="English">EN</button></div>
+  <a class="b pink small" href="#install" data-t="navinstall">Install</a>
+</div></header>
+
+<main id="demo">
+  <section class="hero">
+    <div class="sel">
+      <h1 id="title"></h1>
+      <i class="h"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i>
+      <span class="peer" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M3 2l5.500 15 2.300-6.200L17 8.500z" fill="#FFE45C" stroke="#1A141A" stroke-width="1.4" stroke-linejoin="round"/></svg><b>Ariadna</b></span>
+    </div>
+    <p class="line"><span data-t="sub1">AI loves making up colors, buttons and shadows. With these three skills, it uses</span> <mark data-t="sub2">the ones you already have</mark>.</p>
+  </section>
+
+  <section class="window">
+    <div class="bar">
+      <div class="files" role="group" data-label="pick">
+        <button type="button" data-ex="01-confirm-pickup" data-t="ex1">Pickup</button>
+        <button type="button" data-ex="02-late-order" data-t="ex2">Late order</button>
+      </div>
+      <div class="filter" role="group" data-label="version">
+        <button type="button" data-side="before" data-t="before">Without</button>
+        <button type="button" data-side="after" data-t="after">With skills</button>
+      </div>
+    </div>
+    <div class="desk">
+      <div class="canvas frames" id="canvas">
+        <div class="frame" data-frame="before"><span class="tag" data-t="tag1">without skills</span><div class="screen"><iframe id="before" sandbox="allow-same-origin" tabindex="-1"></iframe></div></div>
+        <div class="frame" data-frame="after"><span class="tag" data-t="tag2">with skills</span><div class="screen"><iframe id="after" sandbox="allow-same-origin" tabindex="-1"></iframe></div></div>
+      </div>
+      <aside class="panel">
+        <p class="stat"><b id="count">0</b> <span id="verdict"></span></p>
+        <div class="split" id="split" aria-hidden="true"></div>
+        <div id="list"></div>
+      </aside>
+    </div>
+  </section>
+  <p class="note" data-t="note">Staged example, with a made-up laundry app. The checker did the counting.</p>
+
+  <section class="sec" id="try">
+    <div class="sec-head"><h2 data-t="h2p">Play with the button</h2></div>
+    <div class="window play">
+      <div class="canvas stage"><div class="pick-me" id="target">
+        <i class="h"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i>
+        <span id="view"></span>
+        <span class="peer" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M3 2l5.500 15 2.300-6.200L17 8.500z" fill="#FFE45C" stroke="#1A141A" stroke-width="1.4" stroke-linejoin="round"/></svg><b id="mood"></b></span>
+      </div></div>
+      <div class="props" id="props"></div>
+      <pre class="code" id="paint"></pre>
+    </div>
+  </section>
+
+  <section class="sec ruled" id="skills">
+    <div class="sec-head"><h2 data-t="h2b">Three skills</h2></div>
+    <div class="shell">
+      <div class="proc" role="tablist" data-label="skills">
+        <button type="button" role="tab" id="t0" aria-controls="p0"><span class="n">01</span><span class="ti">ds-map</span><span class="tx" data-t="s1">Reads your code and notes what exists.</span></button>
+        <button type="button" role="tab" id="t1" aria-controls="p1"><span class="n">02</span><span class="ti">ds-build</span><span class="tx" data-t="s2">Builds the screen with those parts. If one is missing, it tells you.</span></button>
+        <button type="button" role="tab" id="t2" aria-controls="p2"><span class="n">03</span><span class="ti">ds-review</span><span class="tx" data-t="s3">Finds what slipped through.</span></button>
+      </div>
+      <div class="out" role="tabpanel" id="p0" aria-labelledby="t0"><p class="cap"><i></i>DS.md</p>
+        <div class="row"><b data-t="m1">Blue</b><span data-t="m1b">what you can press</span></div>
+        <div class="row"><b data-t="m2">Yellow</b><span data-t="m2b">late order</span></div>
+        <div class="row"><b data-t="m3">Button</b><span data-t="m3b">one blue per screen</span></div>
+      </div>
+      <div class="out" role="tabpanel" id="p1" aria-labelledby="t1"><p class="cap"><i></i><span data-t="f2">pickup screen</span></p>
+        <div class="row"><span data-t="b1">Pick a time</span><em>Choice</em></div>
+        <div class="row"><span data-t="b2">See the price and confirm</span><em>Pay</em></div>
+        <div class="row"><span data-t="b3">Send a photo of a stain</span><em class="gap" data-t="b3b">missing</em></div>
+      </div>
+      <div class="out" role="tabpanel" id="p2" aria-labelledby="t2"><p class="cap"><i></i>ds-check</p>
+        <div class="row"><b>vr-button--ghost</b><span>vr-button--quiet</span></div>
+        <div class="row"><b>#6366f1</b><span>--vr-sky</span></div>
+        <div class="row"><b>padding: 14px</b><span>--vr-space-4</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="end" id="install"><div class="shell">
+  <h2><span data-t="h2c">Want to try it?</span><span class="caret">_</span></h2>
+  <div class="cmd"><code>npx skills add ariadnacavalcantee/ds-skills</code><button class="b ink small copy" type="button" data-t="copy">Copy</button></div>
+  <p data-t="p2c">Then ask your AI: "map my design system"</p>
+  <div class="links"><a class="b" href="https://github.com/ariadnacavalcantee/ds-skills">GitHub</a><a class="b" href="https://ariadnacavalcante-site.vercel.app" data-t="site">Portfolio</a><a class="b" href="https://www.linkedin.com/in/ariadna-cavalcante">LinkedIn</a></div>
+  <p class="foot">© 2026 Ariadna Cavalcante</p>
+</div></footer>
+<script src="site/results.js"></script>
+<script src="site/playground.js"></script>
+<script src="site/page.js"></script>
+</body>
+</html>

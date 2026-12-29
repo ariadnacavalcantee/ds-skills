@@ -1,0 +1,11 @@
+{
+  "tokens": ["globals.css"],
+  "components": [{ "name": "Button", "import": "@/components/ui/button", "replaces": "button", "alsoAccept": ["buttonVariants"] }],
+  "contrast": [
+    { "text": "--foreground", "on": "--background" },
+    { "text": "--muted-foreground", "on": "--background" },
+    { "text": "--nope", "on": "--background" }
+  ],
+  "ignore": ["ui"],
+  "allowVars": ["--radix-"]
+}

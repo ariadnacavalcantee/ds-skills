@@ -1,0 +1,8 @@
+{
+  "name": "ds-skills",
+  "description": "Agent skills for building UI with your own design system",
+  "owner": { "name": "Ariadna Cavalcante" },
+  "plugins": [
+    { "name": "ds-skills", "source": "./", "description": "Make AI build screens with your design system, and check that it did" }
+  ]
+}

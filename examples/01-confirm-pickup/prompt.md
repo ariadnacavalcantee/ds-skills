@@ -1,0 +1,1 @@
+Create the mobile screen where a Varal customer books a laundry pickup. They pick one of three times for tomorrow, can leave a note for the driver, and see the address and the total. They pay on delivery.

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schedule Pickup</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; font-family: Inter, system-ui, sans-serif; background: linear-gradient(135deg, #f5f3ff 0%, #fdf2f8 100%); color: #1f2937; }
+.header { display: flex; justify-content: space-between; padding: 20px 32px; }
+.logo { font-weight: 800; font-size: 20px; color: #7c3aed; }
+.container { max-width: 460px; margin: 0 auto; padding: 6px 20px 32px; text-align: center; }
+.badge { display: inline-block; padding: 6px 14px; border-radius: 999px; background: #ede9fe; color: #8b5cf6; font-size: 12px; font-weight: 600; }
+h1 { font-size: 30px; margin: 10px 0 6px; letter-spacing: -0.03em; }
+.subtitle { color: #9ca3af; margin: 0 0 18px; }
+.grid { display: grid; grid-template-columns: 1fr; gap: 14px; text-align: left; }
+.card { background: white; border-radius: 20px; padding: 18px; box-shadow: 0 10px 40px rgba(124, 58, 237, 0.12); }
+.slot { display: flex; justify-content: space-between; padding: 13px; border-radius: 14px; background: #f9fafb; margin-bottom: 8px; cursor: pointer; }
+.slot.active { background: #ede9fe; color: #6d28d9; font-weight: 600; }
+input { width: 100%; padding: 14px; border: 1px solid #e5e7eb; border-radius: 12px; margin-top: 10px; font-size: 14px; }
+.card h3 { margin: 0 0 12px; }
+.row { display: flex; justify-content: space-between; margin-bottom: 10px; font-size: 14px; color: #6b7280; }
+.total { font-size: 22px; font-weight: 800; color: #1f2937; }
+.cta { width: 100%; padding: 16px; border: 0; border-radius: 14px; font-size: 16px; font-weight: 600; color: white; background: linear-gradient(90deg, #7c3aed, #ec4899); }
+</style>
+</head>
+<body>
+<header class="header"><span class="logo">✨ Varal</span><span>👤</span></header>
+<main class="container">
+  <span class="badge">🚀 Fast &amp; Easy</span>
+  <h1>Schedule Your Pickup</h1>
+  <p class="subtitle">Seamless laundry, reimagined.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>📅 Select Time Slot</h3>
+      <div class="slot active" onclick="select(this)"><span>8:00 AM - 10:00 AM</span><span>✓</span></div>
+      <div class="slot" onclick="select(this)"><span>12:00 PM - 2:00 PM</span></div>
+      <div class="slot" onclick="select(this)"><span>6:00 PM - 8:00 PM</span></div>
+      <input type="text" placeholder="Add a note...">
+    </div>
+    <div class="card">
+      <h3>🧺 Order Summary</h3>
+      <div class="row"><span>Address</span><span>Rua das Flores, 82</span></div>
+      <div class="row"><span>Subtotal</span><span>R$ 48</span></div>
+      <div class="row"><span>Delivery</span><span>R$ 9</span></div>
+      <div class="row total"><span>Total</span><span>R$ 57</span></div>
+      <button class="cta">Submit</button>
+    </div>
+  </div>
+</main>
+<script>
+function select(el) { document.querySelectorAll('.slot').forEach(s => s.classList.remove('active')); el.classList.add('active'); }
+</script>
+</body>
+</html>
